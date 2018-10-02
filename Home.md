@@ -9,6 +9,7 @@ The aim of this section is to establish a common nomenclature to be used among t
    3. G is a generator of a cyclic subgroup of E(F_p);
    4. n is the order of the cyclic subgroup determined by G;
    5. h is the so called cofactor, computed as h = |E(F_p)| / n.
-Lowercase letters are used to denote scalars, while the uppercase equivalent denotes the linked EC point, e.g. cG = C. The coordinates of an EC point should be represented as (x_C, y_C);
+
+Lowercase letters are used to denote scalars, while the uppercase equivalent denotes the linked EC point, e.g. cG = C = (x_C,y_C). The coordinates of an EC point should be represented as in the previous example;
 * Elliptic curves' key pair: the pair of private and public key should be denoted as (q, Q). If more pairs are needed subscripts should be used;
 * Signature algorithms (ECDSA and Schnorr): || denotes concatenation of bytes string, the conversion functions should be written extensively (hash, bytes, int, etc.), the cryptographically secure nonce should be denoted by k and the equivalent EC with K = (x_K, y_K);
