@@ -3,7 +3,7 @@ The aim of this section is to establish a common nomenclature to be used among t
 
 * Prime numbers: the lowercase letter p should represent an odd prime number;
 * Fields: for a general field the letter K should be used, while the finite field of order q = p^k, where p is an odd prime and k an integer, should be represented as F_q;
-* Elliptic curves: in general an elliptic curve is denoted by E(K), which represents the generalized weierstrass equation. For what concerns our purposes K will always be a prime finite field (F_p). In this case we can define an elliptic curve entirely through the so called elliptic curve domain parameters: T = (a, b, p, G, n, h).
+* Elliptic curves: in general an elliptic curve is denoted by E(K), which represents the set of points satisfying the generalized weierstrass equation plus the point at infinity. For what concerns our purposes K will always be a prime finite field (F_p). In this case we can define an elliptic curve entirely through the so called elliptic curve domain parameters: T = (a, b, p, G, n, h).
    1. a and b defines the weierstrass equation y^2 = x^3 + ax + b;
    2. p determines the finite field over which the curve is defined E(F_p): y^2 = x^3 + ax + b (mod p);
    3. G is a generator of a cyclic subgroup of E(F_p);
